@@ -1,5 +1,5 @@
 ### With make
-Installing is easy as pie, the only command needed is the following:
+Installing with `make` is easy as pie, the only command needed is the following:
 ```bash
 root# make install
 ```
