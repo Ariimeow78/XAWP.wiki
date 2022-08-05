@@ -1,4 +1,3 @@
-# Automatic setup
 The easiest and fastest method to compile and install XAWP is by executing the following command:
 ```bash
 root# bash ./setup.sh
