@@ -46,3 +46,5 @@ Of course, this command needs to be executed in the same directory with the `Mak
 ```bash
 foo$ make -j2 # will use only 2 CPU threads
 ```
+
+The next step would be to [install](../Install) XAWP.
