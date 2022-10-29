@@ -3,7 +3,7 @@ Installing with `make` is easy as pie, the only command needed is the following:
 ```bash
 root# make install
 ```
-### Installing configuration manually
+### Installing manually
 However, there is another manual option that requires copying by the final build to the system and making it executable:
 ```bash
 root# cp ./build/xawp /usr/bin/ # Copies the build to /usr/bin
@@ -12,7 +12,7 @@ root# chmod +x /usr/bin/xawp    # Changes the permissions of the file to be exec
 <hr><br>
 You also need to install the configuration file. To do so, follow the next steps:
 
-### With `make`
+### Installing configuration with `make`
 Just like installing with `make`, using using it to install the configuration file across all users is easy:
 ```bash
 root# make install-config
