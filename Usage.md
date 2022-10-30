@@ -1,14 +1,31 @@
-XAWP - X11 Animated Wallpaper Player
-Play animated wallpapers in X11 by passing XAWP a directory containing the
-pictures frames wanted to be displayed.
+XAWP is an animated wallpaper player written with the Imlib2 library for X11 desktops such as GNU/Linux or FreeBSD(and more).
 
-Usage: [options] images_path
+The basics of it are very simple: Every frame will have it's own image files which XAWP will display each with specific time interval and repeat.
 
-Options:
--h, --help 	 Output this help list and exit
--t, --time 	 Set the time XAWP needs to wait between the
-		 change of images: --time seconds.milliseconds
--v, --version 	 Output version information and license and exit
--D, --debug 	 Output the debug log
+It's uses a lot resources such as RAM and CPU. A simple animated wallpaper with 15 frames and with a resolution of 1080x1920 (1080p/FullHD) can easily use 130MiB of RAM and if running on an old processor(before Intel Core Duo), the CPU usage can be quite noticeable.
 
-Note that XAWP uses a lot of resources like RAM and CPU!
+It is not supposed to run in modern Desktop Environments such as KDE Plasma, Cinnamon, GNOME(and more), but with thinkering it can be done. Instead, XAWP is written for primitive X11 Window Managers such as dwm.
+
+Unlike most FOSS Animated Wallpaper Players/Engines, XAWP can run along with screen compositors such as compton or it's fork, picom. So you can actually see the animated wallpaper in a transparent terminal or window.
+
+## Running XAWP
+Before running, XAWP needs to be configured.<br>
+To see how to configure XAWP, check the [configuring](Configuring) wiki page.<br>
+
+### Automatically
+If using `startx`, `.xinitrc` needs to contain the `xawp &` command, with arguments at your choice:
+```bash
+# .xinitrc
+
+xawp &  # Execute XAWP to run in background
+exec dwm > /home/foo/.dwm.log  # Execute dwm Window Manager
+```
+
+### Manually
+XAWP can also be run manually after the Window Manager started running.
+Just execute `xawp` with arguments at your choice. You can also add `&` at the end to still be able to run commands in the terminal. Note that if you close the shell or terminal, xawp will be killed.
+```bash
+foo$ xawp &
+```
+
+If you have a command-like menu like `dmenu`, you can use that as well and you wouldn't bother with running terminal. 
