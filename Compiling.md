@@ -22,7 +22,8 @@ The dependencies XAWP needs for compiling and executing are the following:
  - gmake     (for BSD based systems)
  - imlib2    (dev)
  - libx11    (dev)
- - libconfig (dev)<br>
+ - libconfig (dev)
+
 **NOTE**: From system to system, the packages may have different name!
 
 ### Automatic compiling
