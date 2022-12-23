@@ -23,9 +23,13 @@ exec dwm > /home/foo/.dwm.log  # Execute dwm Window Manager
 
 ### Manually
 XAWP can also be run manually after the Window Manager started running.
-Just execute `xawp` with arguments at your choice. You can also add `&` at the end to still be able to run commands in the terminal. Note that if you close the shell or terminal, xawp will be killed.
+Just execute `xawp` with arguments at your choice. You can also add `&` at the end to still be able to run commands in the terminal, or append `setsid` to the begining of the program. Note that if you close the shell or terminal, xawp will be killed when not using setsid.
 ```bash
+# With child process ID
 foo$ xawp &
+
+# With detached process ID
+foo$ setsid xawp
 ```
 
 If you have a command-like menu like `dmenu`, you can use that as well and you wouldn't bother with running terminal. 
