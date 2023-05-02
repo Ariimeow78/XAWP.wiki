@@ -1,1 +1,1 @@
-<div style="text-align: center">XAWP Copyright© 2022 - Licensed under GNU GPL V3+</div>
+<div style="text-align: center">XAWP Copyright© 2022-2023 - Licensed under GNU GPL V3+</div>
