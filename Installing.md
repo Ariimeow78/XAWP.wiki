@@ -9,7 +9,7 @@ However, there is another manual option that requires copying by the final build
 root# cp ./build/xawp /usr/bin/ # Copies the build to /usr/bin
 root# chmod +x /usr/bin/xawp    # Changes the permissions of the file to be executable
 ```
-<hr><br>
+<hr>
 You also need to install the configuration file. To do so, follow the next steps:
 
 ### Installing configuration with `make`
