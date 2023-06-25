@@ -32,4 +32,4 @@ foo$ xawp &
 foo$ setsid xawp
 ```
 
-If you have a command-like menu like `dmenu`, you can use that as well and you wouldn't bother with running terminal. 
+If you have a command-like menu such as [`dmenu`](https://tools.suckless.org/dmenu/), you can use that as well and you wouldn't need to bother running a terminal. 
